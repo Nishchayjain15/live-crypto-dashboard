@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Live Crypto ML Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <h1>📊 Live Crypto Dashboard</h1>
+
+  <!-- Price Cards -->
+  <div class="cards">
+    <div class="card">
+      <h3>Bitcoin (USD)</h3>
+      <p id="btcPrice">--</p>
+    </div>
+
+    <div class="card">
+      <h3>Ethereum (USD)</h3>
+      <p id="ethPrice">--</p>
+    </div>
+
+    <div class="card">
+      <h3>BTC Predicted (USD)</h3>
+      <p id="btcPred">--</p>
+    </div>
+
+    <div class="card">
+      <h3>ETH Predicted (USD)</h3>
+      <p id="ethPred">--</p>
+    </div>
+  </div>
+
+   <!-- Charts -->
+  <div class="charts">
+    <div class="chart-card">
+      <h3>Bitcoin Price (Actual vs Predicted)</h3>
+      <canvas id="btcChart"></canvas>
+    </div>
+  
+    <div class="chart-card">
+      <h3>Ethereum Price (Actual vs Predicted)</h3>
+      <canvas id="ethChart"></canvas>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
